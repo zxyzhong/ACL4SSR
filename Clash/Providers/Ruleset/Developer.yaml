@@ -1,6 +1,6 @@
 payload:
   # 内容：Developer 开发者常用国外网站、镜像和论坛
-  # 数量：25条
+  # 数量：26条
   - DOMAIN-SUFFIX,apache.org
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,docker.io
@@ -26,3 +26,4 @@ payload:
   - DOMAIN-SUFFIX,spring.net
   - DOMAIN-SUFFIX,stackoverflow.com
   - DOMAIN-SUFFIX,vercel.com
+  - DOMAIN-SUFFIX,npmjs.org
