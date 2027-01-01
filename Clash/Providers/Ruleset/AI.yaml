@@ -1,6 +1,6 @@
 payload:
   # 内容：内容：AI平台-国外
-  # 数量：55条
+  # 数量：58条
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,antigravity
   - DOMAIN-KEYWORD,claude
@@ -56,3 +56,6 @@ payload:
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
